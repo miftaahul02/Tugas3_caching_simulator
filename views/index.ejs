@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>Cache Simulator</title>
+
+<link rel="stylesheet"
+href="/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<h1>Cache Strategy Simulator</h1>
+
+<div class="grid">
+
+<div class="card">
+<h3>Redis Hit</h3>
+<p id="redisHit">0</p>
+</div>
+
+<div class="card">
+<h3>Redis Miss</h3>
+<p id="redisMiss">0</p>
+</div>
+
+<div class="card">
+<h3>Memcached Hit</h3>
+<p id="memHit">0</p>
+</div>
+
+<div class="card">
+<h3>Memcached Miss</h3>
+<p id="memMiss">0</p>
+</div>
+
+<div class="card">
+<h3>Invalidation</h3>
+<p id="invalidation">0</p>
+</div>
+
+<div class="card">
+<h3>Eviction</h3>
+<p id="eviction">0</p>
+</div>
+
+<div class="card">
+<h3>CDN Hit</h3>
+<p id="cdnHit">0</p>
+</div>
+
+<div class="card">
+<h3>CDN Miss</h3>
+<p id="cdnMiss">0</p>
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button onclick="redisTest()">
+Redis Test
+</button>
+
+<button onclick="memcachedTest()">
+Memcached Test
+</button>
+
+<button onclick="invalidateCache()">
+Invalidate Cache
+</button>
+
+<button onclick="evictionTest()">
+Generate Eviction
+</button>
+
+<button onclick="cdnTest()">
+CDN Simulation
+</button>
+
+</div>
+
+<canvas id="chart"></canvas>
+
+<h2>Activity Log</h2>
+
+<div id="logs"></div>
+
+<script src="/app.js"></script>
+
+</body>
+</html>

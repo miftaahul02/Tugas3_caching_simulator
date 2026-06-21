@@ -1,0 +1,14 @@
+{
+  "name": "cache-simulator",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.1",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "redis": "^4.6.12"
+  }
+}
